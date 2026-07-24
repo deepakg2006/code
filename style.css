@@ -1,0 +1,53 @@
+.box{
+            background-color: lightcoral;
+            height: 100px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 20px;
+         }
+         .hello{
+            background-color: lightblue;
+            height: 100px;
+            width: 150px;
+            margin: 50px;
+            border: 2px solid black;
+            border-radius: 20px;
+         }
+         .hi{
+            background-color: lightgreen;
+            height: 100px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 20px;
+         }
+
+                 .btn1{
+            background-color: blue;
+            height: 30px;
+            width: 100px;
+            border: 2px solid blue;
+            border-radius: 5px;
+        }
+          .btn2{
+            background-color: rgb(16, 255, 135);
+            height: 30px;
+            width: 100px;
+            border: 2px solid  rgb(16, 255, 135);
+            border-radius: 5px;
+        }
+
+         .btn3{
+           
+            height: 30px;
+            width: 100px;
+            border: 2px solid  rgb(16, 255, 135);
+            border-radius: 5px;
+        }
+
+         .btn4{
+            background-color: rgb(16, 255, 135);
+            height: 30px;
+            width: 100px;
+            border: 2px solid  rgb(16, 255, 135);
+            
+        }
